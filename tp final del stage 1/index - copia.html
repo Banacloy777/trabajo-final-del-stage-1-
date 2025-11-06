@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Taekwondo WT — Guía, imágenes y reglas</title>
+  <meta name="description" content="Guía visual de Taekwondo World Taekwondo (WT): imágenes, equipamiento y reglas principales para combates." />
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <div class="brand">
+        <img src="images/logo-placeholder.png" alt="Logo Taekwondo" class="brand-logo" />
+        <div>
+          <h1>Taekwondo WT</h1>
+          <p class="muted">Guía visual: imágenes, equipamiento y reglas principales de combate</p>
+        </div>
+      </div>
+
+      <nav aria-label="Navegación principal" class="nav">
+        <a href="#reglas">Reglas</a>
+        <a href="#equipamiento">Equipamiento</a>
+        <a href="#galeria">Galería</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-text">
+        <h2 id="hero-title">Competencia, técnica y espíritu olímpico</h2>
+        <p class="lead">Resumen claro y visual de las reglas WT, cómo se puntúa un combate y qué equipamiento se usa.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#reglas">Ver reglas</a>
+          <button class="btn ghost" id="playDemo">Ver demo (galería)</button>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="images/hero-placeholder.jpg" alt="Combate de Taekwondo WT" />
+      </div>
+    </section>
+
+    <!-- EQUIPAMIENTO -->
+    <section id="equipamiento" class="card">
+      <h3>Equipamiento esencial</h3>
+      <div class="grid-3">
+        <article class="equip">
+          <img src="images/dobok.jpg" alt="Dobok - uniforme">
+          <h4>Dobok</h4>
+          <p>Uniforme oficial usado en entrenamientos y competiciones.</p>
+        </article>
+        <article class="equip">
+          <img src="images/casco.jpg" alt="Casco de protección">
+          <h4>Casco (Headgear)</h4>
+          <p>Protección obligatoria para la cabeza. En WT se usa casco electrónico en torneos oficiales.</p>
+        </article>
+        <article class="equip">
+          <img src="images/protector-pecho.jpg" alt="Protector de pecho (hogu)">
+          <h4>Protector de torso (Hogu)</h4>
+          <p>Zona donde se registran puntos. En WT, los petos suelen ser electrónicos.</p>
+        </article>
+      </div>
+      <p class="muted small">Consejo: completa tu carpeta <code>images/</code> con fotos reales y nombres como <code>dobok.jpg</code>, <code>casco.jpg</code>, <code>protector-pecho.jpg</code>.</p>
+    </section>
+
+    <!-- REGLAS -->
+    <section id="reglas" class="card">
+      <h3>Reglas principales (resumen)</h3>
+      <p class="muted">A continuación se muestran reglas y puntuaciones típicas en competiciones WT.</p>
+
+      <div class="accordion" role="tablist" aria-label="Reglas principales">
+        <button class="acc-toggle" aria-expanded="false">Formato del combate</button>
+        <div class="acc-panel">
+          <ul>
+            <li>Combate en 3 rounds de 2 minutos (puede variar por categoría).</li>
+            <li>Un minuto de descanso entre rounds.</li>
+            <li>Rondas arbitradas por jueces y registro electrónico donde aplique.</li>
+          </ul>
+        </div>
+
+        <button class="acc-toggle" aria-expanded="false">Sistema de puntuación</button>
+        <div class="acc-panel">
+          <table class="rules-table" summary="Puntuación de acciones">
+            <thead><tr><th>Acción</th><th>Puntos</th></tr></thead>
+            <tbody>
+              <tr><td>Patada al torso (hogu)</td><td>1 punto</td></tr>
+              <tr><td>Patada al torso con giro</td><td>3 puntos</td></tr>
+              <tr><td>Patada a la cabeza</td><td>3 puntos</td></tr>
+              <tr><td>Patada a la cabeza con giro</td><td>4 o 5 puntos</td></tr>
+              <tr><td>Punto por penalización del rival</td><td>1 punto</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <button class="acc-toggle" aria-expanded="false">Faltas y penalizaciones</button>
+        <div class="acc-panel">
+          <ol>
+            <li>Agarre, sujetar y empujar repetido</li>
+            <li>Golpes con la mano a la cara</li>
+            <li>Atacar a un oponente caído</li>
+            <li>Comportamiento antideportivo</li>
+          </ol>
+          <p class="muted small">Las faltas llevan advertencias y, tras acumulación, puntos otorgados al oponente o descalificación.</p>
+        </div>
+
+        <button class="acc-toggle" aria-expanded="false">Intervención médica y K.O.</button>
+        <div class="acc-panel">
+          <p>Si un competidor no puede continuar por lesión, el árbitro decide (KO, RSC, abandono). La seguridad siempre prevalece.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALERÍA -->
+    <section id="galeria" class="card">
+      <h3>Galería</h3>
+      <div class="gallery" aria-live="polite">
+        <!-- replace with real images -->
+        <figure><img src="images/combate1.jpg" alt="Patada a la cabeza"><figcaption>Patada a la cabeza</figcaption></figure>
+        <figure><img src="images/combate2.jpg" alt="Giro en patada"><figcaption>Giro en patada</figcaption></figure>
+        <figure><img src="images/podium.jpg" alt="Podio de competición"><figcaption>Podio</figcaption></figure>
+      </div>
+      <p class="muted small">Sugerencia: para imágenes libres usa Wikimedia Commons y guarda en <code>images/</code>.</p>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="card">
+      <h3>FAQ / Preguntas frecuentes</h3>
+      <dl>
+        <dt>¿Qué es WT?</dt>
+        <dd>World Taekwondo (WT) es la federación internacional que regula la disciplina olímpica moderna.</dd>
+
+        <dt>¿Cómo se gana un combate?</dt>
+        <dd>Sumando más puntos que el rival al final del combate o mediante KO/descalificación.</dd>
+
+        <dt>¿Se usa tecnología?</dt>
+        <dd>Sí: petos y cascos electrónicos registran impactos en competiciones oficiales.</dd>
+      </dl>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <small>Guía visual — Taekwondo WT • Hecho para entrega</small>
+      <div class="footer-links">
+        <a href="#">Contacto</a>
+        <a href="#">Créditos de imágenes</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // ACCORDION
+    document.querySelectorAll('.acc-toggle').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const expanded = btn.getAttribute('aria-expanded') === 'true';
+        btn.setAttribute('aria-expanded', String(!expanded));
+        btn.classList.toggle('open', !expanded);
+        const panel = btn.nextElementSibling;
+        if (!expanded) {
+          panel.style.maxHeight = panel.scrollHeight + 'px';
+        } else {
+          panel.style.maxHeight = null;
+        }
+      });
+    });
+
+    // EXAMPLES: gallery demo and play button
+    document.getElementById('playDemo').addEventListener('click', () => {
+      const first = document.querySelector('.gallery figure img');
+      if (first) first.scrollIntoView({behavior:'smooth', block:'center'});
+    });
+
+    // COPY-TO-CLIPBOARD: copy summary of rules
+    const copyBtn = document.getElementById('copy');
+    if (copyBtn) {
+      copyBtn.addEventListener('click', async () => {
+        const rules = Array.from(document.querySelectorAll('.accordion .acc-panel'))
+          .map(p => p.innerText.trim()).join('\\n\\n');
+        try {
+          await navigator.clipboard.writeText(rules || 'Reglas resumidas');
+          copyBtn.textContent = 'Copiado ✓';
+          setTimeout(()=>copyBtn.textContent = 'Copiar pasos', 1400);
+        } catch (e) {
+          copyBtn.textContent = 'Error';
+          setTimeout(()=>copyBtn.textContent = 'Copiar pasos', 1400);
+        }
+      });
+    }
+
+    // Simple accessibility: collapse all accordion on load
+    window.addEventListener('load', () => {
+      document.querySelectorAll('.acc-panel').forEach(p => p.style.maxHeight = null);
+    });
+  </script>
+</body>
+</html>
